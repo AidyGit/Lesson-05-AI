@@ -60,5 +60,5 @@ Haiku נכשל בעיקר ב־comparison (0.67), synthesis (0.75) ו־stale (0.5
 
 - `gate.py --config baseline`: נחסם על `cost_per_task`: 0.01577 > 0.008. `latency_p95` היה 13.92s ולכן עבר.
 - `ACTIVE` הוגדר ל־`cascade`; `gate.py --config cascade --approve` עבר. pass 0.933, עלות 0.002122 לתשובה, p95 14.64s. נשמר `baseline.json` עם 28/30 משימות שעברו.
-- PRs לא נוצרו: התיקייה שנמסרה אינה ריפו Git ואינה כוללת את ריפו שיעור 4. שינוי `ACTIVE` ואימות השער בוצעו מקומית בלבד.
+- הריפו פורסם ב־[GitHub](https://github.com/AidyGit/Lesson-05-AI). לא נפתחו PRs נפרדים לתצורת `cascade` או ל־Haiku; שינוי `ACTIVE` ואימות השער בוצעו ונשמרו ב־`main`.
 - `gate.py --config haiku`: נחסם על `must_not_say` (0.911 < 0.95), `task_pass_rate` (0.800 < 0.90), ורגרסיות ב־`y01`, `t01`, `m04`, `m06` מול baseline המאושר.
